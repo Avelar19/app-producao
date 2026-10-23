@@ -1,0 +1,8 @@
+# Arquivos temporários
+*.tmp
+
+# Logs de execução
+logs/*.log
+
+# Configuração sensível
+backend/.env

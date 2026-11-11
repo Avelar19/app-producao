@@ -6,3 +6,6 @@ logs/*.log
 
 # Configuração sensível
 backend/.env
+
+# Identificadores temporários de processos
+pids/*.pid
